@@ -1,0 +1,223 @@
+{
+    "Partidas": [
+        {
+            "Apuesta": 5.0,
+            "BolasCompradasBE": [
+                0
+            ],
+            "BolasPremiadasBE": [
+                0
+            ],
+            "BolasPremiadasBase": [
+                58,
+                36,
+                27,
+                10
+            ],
+            "Bombo": [
+                42,
+                50,
+                40,
+                54,
+                31,
+                35,
+                12,
+                36,
+                18,
+                23,
+                47,
+                8,
+                72,
+                27,
+                65,
+                39,
+                3,
+                75,
+                20,
+                68,
+                77,
+                10,
+                14,
+                57,
+                67,
+                55,
+                26,
+                58,
+                48,
+                79
+            ],
+            "Carton": [
+                24,
+                7,
+                58,
+                36,
+                34,
+                16,
+                27,
+                13,
+                10,
+                62,
+                43,
+                28,
+                51,
+                60,
+                4
+            ],
+            "DobleONada": {
+                "Entrada": false,
+                "Resultado": 0.0
+            },
+            "GanadoBase": 4.0,
+            "GanadoBolasExtra": 0.0,
+            "id": 3
+        },
+        {
+            "Apuesta": 5.0,
+            "BolasCompradasBE": [
+                0
+            ],
+            "BolasPremiadasBE": [
+                0
+            ],
+            "BolasPremiadasBase": [
+                43,
+                24,
+                71,
+                25
+            ],
+            "Bombo": [
+                48,
+                32,
+                36,
+                28,
+                24,
+                80,
+                23,
+                25,
+                70,
+                31,
+                3,
+                1,
+                57,
+                68,
+                43,
+                2,
+                46,
+                53,
+                59,
+                71,
+                12,
+                69,
+                18,
+                29,
+                58,
+                66,
+                60,
+                13,
+                45,
+                35
+            ],
+            "Carton": [
+                8,
+                34,
+                43,
+                4,
+                65,
+                41,
+                39,
+                24,
+                64,
+                17,
+                40,
+                22,
+                71,
+                74,
+                25
+            ],
+            "DobleONada": {
+                "Entrada": false,
+                "Resultado": 0.0
+            },
+            "GanadoBase": 4.0,
+            "GanadoBolasExtra": 0.0,
+            "id": 2
+        },
+        {
+            "Apuesta": 5.0,
+            "BolasCompradasBE": [
+                18,
+                18,
+                66
+            ],
+            "BolasPremiadasBE": [
+                0
+            ],
+            "BolasPremiadasBase": [
+                12,
+                20,
+                69,
+                11,
+                45,
+                1,
+                8,
+                46
+            ],
+            "Bombo": [
+                72,
+                38,
+                45,
+                59,
+                46,
+                33,
+                47,
+                4,
+                75,
+                8,
+                50,
+                2,
+                57,
+                49,
+                28,
+                11,
+                27,
+                3,
+                7,
+                69,
+                64,
+                77,
+                12,
+                76,
+                20,
+                1,
+                30,
+                9,
+                52,
+                67
+            ],
+            "Carton": [
+                12,
+                20,
+                22,
+                69,
+                42,
+                11,
+                36,
+                73,
+                45,
+                1,
+                24,
+                8,
+                43,
+                46,
+                41
+            ],
+            "DobleONada": {
+                "Entrada": true,
+                "Resultado": 8.0
+            },
+            "GanadoBase": 8.0,
+            "GanadoBolasExtra": 0.0,
+            "id": 1
+        }
+    ]
+}
